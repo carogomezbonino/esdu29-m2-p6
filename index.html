@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuentro Sincrónico - Práctica 6 | ESDU</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-brand">
+                <img src="https://esdu.ffyl.uncu.edu.ar/pluginfile.php/1/theme_adaptable/logo/1710238677/Logo_Esdu_Extendido.png" alt="ESDU" class="logo">
+                <div>
+                    <h1>Encuentro Sincrónico - Práctica 6</h1>
+                    <p>Transformación Pedagógica Fundamentada con IA</p>
+                </div>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio">Inicio</a>
+                <a href="#estructura">Estructura</a>
+                <a href="#momentos">Momentos</a>
+                <a href="https://bit.ly/esdu-meet" target="_blank" class="btn-meet">Unirse a Meet</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <blockquote>"La práctica reflexiva no consiste en acumular experiencias, sino en construir esquemas de acción y pensamiento que orienten futuras decisiones pedagógicas fundamentadas"</blockquote>
+            <cite>Philippe Perrenoud</cite>
+            <p class="hero-subtitle">Integrar los aprendizajes del Módulo 2 mediante experimentación lúdica y análisis fundamentado de prácticas pedagógicas</p>
+        </div>
+    </section>
+
+    <!-- OBJETIVOS -->
+    <section class="objetivos-section">
+        <div class="container">
+            <div class="objetivos-grid">
+                <div class="objetivo-card">
+                    <div class="objetivo-icon">1</div>
+                    <h3>Reflexión Crítica</h3>
+                    <p>Conectar los 5 marcos teóricos del módulo con nuestras prácticas</p>
+                </div>
+                <div class="objetivo-card">
+                    <div class="objetivo-icon">2</div>
+                    <h3>Experimentación Lúdica</h3>
+                    <p>Usar IA como provocadora del pensamiento pedagógico</p>
+                </div>
+                <div class="objetivo-card">
+                    <div class="objetivo-icon">3</div>
+                    <h3>Análisis Fundamentado</h3>
+                    <p>Identificar fortalezas, tensiones y oportunidades de enriquecimiento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE HORIZONTAL -->
+    <section class="timeline-section" id="estructura">
+        <div class="container">
+            <h2>Estructura del encuentro (90 minutos)</h2>
+            <div class="timeline-horizontal">
+                <div class="timeline-track">
+                    <div class="timeline-card" data-momento="1">
+                        <div class="timeline-time">10'</div>
+                        <h4>Bienvenida</h4>
+                        <p>Repaso integrador</p>
+                    </div>
+                    <div class="timeline-card" data-momento="2">
+                        <div class="timeline-time">5'</div>
+                        <h4>Ecosistemas</h4>
+                        <p>Herramientas disponibles</p>
+                    </div>
+                    <div class="timeline-card" data-momento="3">
+                        <div class="timeline-time">40'</div>
+                        <h4>Taller Lúdico</h4>
+                        <p>4 experimentos con IA</p>
+                    </div>
+                    <div class="timeline-card" data-momento="4">
+                        <div class="timeline-time">25'</div>
+                        <h4>Análisis Profundo</h4>
+                        <p>Marcos teóricos</p>
+                    </div>
+                    <div class="timeline-card" data-momento="5">
+                        <div class="timeline-time">8'</div>
+                        <h4>Cierre</h4>
+                        <p>Síntesis colectiva</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MOMENTOS CON TABS -->
+    <section class="momentos-section" id="momentos">
+        <div class="container">
+            <h2>Momentos del encuentro</h2>
+            
+            <!-- TABS NAVIGATION -->
+            <div class="tabs-nav">
+                <button class="tab-btn active" data-tab="momento1">Momento 1</button>
+                <button class="tab-btn" data-tab="momento2">Momento 2</button>
+                <button class="tab-btn" data-tab="momento3">Momento 3</button>
+                <button class="tab-btn" data-tab="momento4">Momento 4</button>
+                <button class="tab-btn" data-tab="momento5">Momento 5</button>
+            </div>
+
+            <!-- TAB CONTENT -->
+            <div class="tabs-content">
+                
+                <!-- MOMENTO 1 -->
+                <div class="tab-panel active" id="momento1">
+                    <div class="moment-header-tab">
+                        <h3>Bienvenida y Repaso Integrador</h3>
+                        <span class="badge">10 minutos</span>
+                    </div>
+                    
+                    <div class="content-grid">
+                        <div class="content-main">
+                            <h4>Los 5 Marcos Teóricos del Módulo 2</h4>
+                            <p>Revisaremos los marcos conceptuales que han guiado nuestro aprendizaje durante el módulo:</p>
+                            
+                            <!-- FLIP CARDS DE MARCOS TEÓRICOS -->
+                            <div class="flip-cards-grid">
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front">
+                                            <div class="flip-number">1</div>
+                                            <h5>Diversidad Estudiantil</h5>
+                                        </div>
+                                        <div class="flip-card-back">
+                                            <p><strong>Autores clave:</strong> Ezcurra, Carlino</p>
+                                            <p>Comprender las trayectorias heterogéneas de nuestros estudiantes</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front">
+                                            <div class="flip-number">2</div>
+                                            <h5>Ecología de Medios</h5>
+                                        </div>
+                                        <div class="flip-card-back">
+                                            <p><strong>Autores clave:</strong> Postman, Buckingham</p>
+                                            <p>Pensar críticamente sobre las tecnologías en educación</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front">
+                                            <div class="flip-number">3</div>
+                                            <h5>Procesos de Aprendizaje</h5>
+                                        </div>
+                                        <div class="flip-card-back">
+                                            <p><strong>Autores clave:</strong> Bain, Pozo</p>
+                                            <p>Cómo aprenden realmente los estudiantes universitarios</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front">
+                                            <div class="flip-number">4</div>
+                                            <h5>Funciones Ejecutivas</h5>
+                                        </div>
+                                        <div class="flip-card-back">
+                                            <p><strong>Autores clave:</strong> Diamond, Zelazo</p>
+                                            <p>Los procesos cognitivos que sostienen el aprendizaje</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <div class="flip-card-front">
+                                            <div class="flip-number">5</div>
+                                            <h5>IA en Educación</h5>
+                                        </div>
+                                        <div class="flip-card-back">
+                                            <p><strong>Autores clave:</strong> UNESCO, Ferrante</p>
+                                            <p>Criterios para integración fundamentada de IA</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="pregunta-activadora">
+                                <h5>💭 Pregunta activadora</h5>
+                                <p>De los cinco marcos teóricos, ¿cuál resonó más fuertemente con tu práctica pedagógica? ¿Cuál te ayudó a comprender mejor algo que ya hacías, o te abrió perspectivas nuevas?</p>
+                                <p class="instruccion"><em>Responde en el chat con una frase o palabra</em></p>
+                            </div>
+                        </div>
+                        
+                        <div class="content-sidebar">
+                            <div class="info-box">
+                                <h5>Objetivo</h5>
+                                <p>Activar los aprendizajes del Módulo 2 y conectarlos con la Práctica 5</p>
+                            </div>
+                            <div class="info-box reflexion">
+                                <h5>Conexión con Práctica 5</h5>
+                                <p>En el encuentro del 31 de octubre exploramos conceptualmente estos marcos. Hoy los usaremos como lentes para analizar nuestras prácticas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOMENTO 2 -->
+                <div class="tab-panel" id="momento2">
+                    <div class="moment-header-tab">
+                        <h3>Explorar Ecosistemas Disponibles</h3>
+                        <span class="badge">5 minutos</span>
+                    </div>
+                    
+                    <div class="content-grid">
+                        <div class="content-main">
+                            <blockquote class="quote-box">
+                                "Un ecosistema de IA es un espacio donde cargamos materiales específicos y luego dialogamos con una IA que tiene acceso a esos materiales. Las respuestas están contextualizadas, no son genéricas"
+                            </blockquote>
+                            
+                            <h4>Dos opciones disponibles</h4>
+                            
+                            <div class="ecosistemas-grid">
+                                <div class="ecosistema-card">
+                                    <h5>🔷 Gemini Gems</h5>
+                                    <p>Asistente personalizado de Google con todos los materiales del Módulo 2 pre-cargados</p>
+                                    <div class="caracteristicas">
+                                        <p>✓ Responde fundamentado en los textos</p>
+                                        <p>✓ Hace preguntas provocadoras</p>
+                                        <p>✓ Ayuda a analizar prácticas</p>
+                                    </div>
+                                    <p class="enlace-info">📎 Enlace en el chat de Meet</p>
+                                </div>
+                                
+                                <div class="ecosistema-card">
+                                    <h5>📚 NotebookLM</h5>
+                                    <p>Herramienta de Google específica para trabajar con documentos, con materiales del módulo organizados por prácticas</p>
+                                    <div class="caracteristicas">
+                                        <p>✓ Genera resúmenes automáticos</p>
+                                        <p>✓ Crea "podcasts" de audio</p>
+                                        <p>✓ Responde con citas textuales</p>
+                                    </div>
+                                    <p class="enlace-info">📎 Enlace en el chat de Meet</p>
+                                </div>
+                            </div>
+                            
+                            <div class="aclaracion-importante">
+                                <h5>⚠️ Aclaración importante</h5>
+                                <p><strong>Si construiste tu propio ecosistema personalizado:</strong> Úsalo, será más rico porque está personalizado con tu práctica.</p>
+                                <p><strong>Si no lo construiste:</strong> No te preocupes, usa estos ecosistemas generales. La única diferencia es que tendrás que describir brevemente tu práctica en los prompts para contextualizar.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="content-sidebar">
+                            <div class="info-box">
+                                <h5>Objetivo</h5>
+                                <p>Asegurar que todos tengan acceso a herramientas de IA para el taller y el análisis</p>
+                            </div>
+                            <div class="info-box tutorial">
+                                <h5>📹 Video tutorial</h5>
+                                <p>Si recibiste el video tutorial previo, ya sabes cómo acceder. Si no, te mostraremos en pantalla</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOMENTO 3 -->
+                <div class="tab-panel" id="momento3">
+                    <div class="moment-header-tab">
+                        <h3>Taller Lúdico con IA - 4 Experimentos</h3>
+                        <span class="badge">40 minutos</span>
+                    </div>
+                    
+                    <div class="content-grid">
+                        <div class="content-main">
+                            <div class="taller-intro">
+                                <p><strong>Formato:</strong> Grupos pequeños de 3-4 personas en salas de Meet</p>
+                                <p><strong>Tiempo:</strong> 30 minutos en salas + 7 minutos puesta en común</p>
+                                <p><strong>Consigna:</strong> Cada grupo elige 2 de los 4 experimentos disponibles</p>
+                            </div>
+                            
+                            <h4>Los 4 Experimentos Disponibles</h4>
+                            
+                            <!-- ACORDEÓN DE EXPERIMENTOS -->
+                            <div class="accordion">
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>🎨 Experimento 1: La Metáfora Visual</span>
+                                        <span class="accordion-icon">+</span>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p><strong>Objetivo:</strong> Crear una representación visual metafórica de tu práctica pedagógica (no literal, sino conceptual)</p>
+                                        
+                                        <p><strong>Herramientas:</strong></p>
+                                        <ul>
+                                            <li>Ideogram (ideogram.ai)</li>
+                                            <li>Gemini con generación de imágenes</li>
+                                            <li>DALL-E en ChatGPT</li>
+                                        </ul>
+                                        
+                                        <p><strong>Proceso:</strong></p>
+                                        <ol>
+                                            <li>Identificar 3-4 características esenciales de tu práctica</li>
+                                            <li>Formular un prompt describiendo la metáfora</li>
+                                            <li>Generar la imagen</li>
+                                            <li>Subirla al documento colaborativo con explicación</li>
+                                        </ol>
+                                        
+                                        <div class="prompt-ejemplo">
+                                            <h6>Ejemplo de prompt:</h6>
+                                            <p><em>"Crea una imagen metafórica que represente una práctica pedagógica centrada en el diálogo genuino y la construcción colectiva. La imagen debe mostrar elementos que se conectan y entrelazan. Estilo: ilustración educativa, colores cálidos."</em></p>
+                                        </div>
+                                        
+                                        <p class="tip">💡 <strong>Tip:</strong> Si tu práctica parte de problemas reales, la metáfora podría ser un puente entre dos orillas. Si se centra en el diálogo, podría ser un tejido donde diferentes hilos se entrelazan.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>🤔 Experimento 2: El Diálogo Socrático</span>
+                                        <span class="accordion-icon">+</span>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p><strong>Objetivo:</strong> Invertir el rol habitual - que la IA te haga preguntas a ti (no darle respuestas)</p>
+                                        
+                                        <p><strong>Herramientas:</strong></p>
+                                        <ul>
+                                            <li>Gemini (gemini.google.com)</li>
+                                            <li>ChatGPT (chat.openai.com)</li>
+                                            <li>Ecosistemas pre-construidos</li>
+                                        </ul>
+                                        
+                                        <p><strong>Proceso:</strong></p>
+                                        <ol>
+                                            <li>Compartir brevemente tu práctica con la IA</li>
+                                            <li>Pedirle explícitamente que te haga preguntas socráticas</li>
+                                            <li>Recibir y leer las preguntas</li>
+                                            <li>Responder mentalmente 2-3 de esas preguntas</li>
+                                            <li>Copiar las preguntas más provocadoras al documento colaborativo</li>
+                                        </ol>
+                                        
+                                        <div class="prompt-ejemplo">
+                                            <h6>Ejemplo de prompt:</h6>
+                                            <p><em>"He diseñado esta práctica pedagógica: [descripción breve]. En lugar de darme sugerencias, hazme 5 preguntas socráticas que me ayuden a reflexionar más profundamente. Cuestiona mis supuestos, invítame a fundamentar mejor mis decisiones."</em></p>
+                                        </div>
+                                        
+                                        <p class="tip">💡 <strong>Tip:</strong> Las preguntas que genera la IA suelen ser muy potentes. Algunas te incomodarán, y eso es bueno - significa que tocaron algo importante.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>👽 Experimento 3: La Perspectiva Extraña</span>
+                                        <span class="accordion-icon">+</span>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p><strong>Objetivo:</strong> Descentrarnos de nuestra mirada habitual y ver la práctica desde ángulos inesperados</p>
+                                        
+                                        <p><strong>Herramientas:</strong></p>
+                                        <ul>
+                                            <li>Gemini (gemini.google.com)</li>
+                                            <li>ChatGPT (chat.openai.com)</li>
+                                            <li>Ecosistemas pre-construidos</li>
+                                        </ul>
+                                        
+                                        <p><strong>Perspectivas sugeridas:</strong></p>
+                                        <ul>
+                                            <li>Un estudiante universitario del año 2050</li>
+                                            <li>Paulo Freire analizando tu propuesta</li>
+                                            <li>Un antropólogo que estudia rituales educativos</li>
+                                            <li>Un estudiante que odia tu materia</li>
+                                            <li>Un diseñador de experiencias de aprendizaje</li>
+                                        </ul>
+                                        
+                                        <div class="prompt-ejemplo">
+                                            <h6>Ejemplo de prompt:</h6>
+                                            <p><em>"Analiza esta práctica pedagógica desde la perspectiva de Paulo Freire. Adopta completamente su punto de vista. ¿Qué fortalezas identificarías? ¿Qué cuestionarías? ¿Qué sugerencias harías?"</em></p>
+                                        </div>
+                                        
+                                        <p class="tip">💡 <strong>Tip:</strong> Lo interesante es que a veces la IA nos muestra aspectos de nuestra práctica que no habíamos visto, o nos incomoda con cuestionamientos legítimos.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="accordion-item">
+                                    <button class="accordion-header">
+                                        <span>🎵 Experimento 4: La Canción Pedagógica</span>
+                                        <span class="accordion-icon">+</span>
+                                    </button>
+                                    <div class="accordion-content">
+                                        <p><strong>Objetivo:</strong> Crear una canción con letra y música que sintetice tu práctica pedagógica</p>
+                                        
+                                        <p><strong>Herramienta:</strong></p>
+                                        <ul>
+                                            <li>Suno AI (suno.com) - versión gratuita</li>
+                                        </ul>
+                                        
+                                        <p><strong>Proceso:</strong></p>
+                                        <ol>
+                                            <li>Identificar la esencia de tu práctica en 2-3 frases</li>
+                                            <li>Formular un prompt para Suno describiendo qué tipo de canción quieres</li>
+                                            <li>Generar la canción (tarda 1-2 minutos)</li>
+                                            <li>Escucharla</li>
+                                            <li>Copiar el enlace al documento colaborativo</li>
+                                        </ol>
+                                        
+                                        <div class="prompt-ejemplo">
+                                            <h6>Ejemplo de prompt:</h6>
+                                            <p><em>"Crea una canción folk acústica sobre una práctica pedagógica que promueve el diálogo genuino y parte de problemas reales de los estudiantes. La letra debe capturar la idea de construir conocimiento colectivamente, con tono reflexivo pero esperanzador."</em></p>
+                                        </div>
+                                        
+                                        <p class="tip">💡 <strong>Tip:</strong> Sí, algunas canciones salen mejor que otras, pero todas son interesantes. Permítete jugar, reír, sorprenderte.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="distribucion-tiempo">
+                                <h5>⏱️ Distribución del tiempo</h5>
+                                <ul>
+                                    <li><strong>3 min:</strong> Encuadre y organización de salas</li>
+                                    <li><strong>30 min:</strong> Trabajo en salas (grupos 3-4 personas)</li>
+                                    <li><strong>7 min:</strong> Puesta en común en plenario</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="content-sidebar">
+                            <div class="info-box">
+                                <h5>Objetivo</h5>
+                                <p>Usar la IA no de manera instrumental sino como provocadora del pensamiento, generadora de perspectivas inesperadas</p>
+                            </div>
+                            <div class="info-box reflexion">
+                                <h5>Reflexión clave</h5>
+                                <p>En todos los casos, ustedes mantienen su capacidad de juicio crítico. La IA es una herramienta poderosa, pero no piensa por nosotros</p>
+                            </div>
+                            <div class="info-box recursos">
+                                <h5>📎 Recursos</h5>
+                                <p>Todos los prompts y enlaces están en el documento colaborativo compartido en el chat</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- MOMENTO 4 -->
+                <div class="tab-panel" id="momento4">
+                    <div class="moment-header-tab">
+                        <h3>Análisis Profundo Individual</h3>
+                        <span class="badge">25 minutos</span>
+                    </div>
+                    
+                    <div class="content-grid">
+                        <div class="content-main">
+                            <div class="analisis-intro">
+                                <p><strong>Formato:</strong> Trabajo individual + Puesta en común plenaria tipo "galería"</p>
+                                <p><strong>Tiempo:</strong> 12 min individual + 13 min puesta en común</p>
+                            </div>
+                            
+                            <blockquote class="quote-box">
+                                "¿Cómo iluminan los marcos teóricos del Módulo 2 mi práctica pedagógica?"
+                            </blockquote>
+                            
+                            <h4>Guía para el análisis</h4>
+                            
+                            <div class="preguntas-guia">
+                                <div class="pregunta-card">
+                                    <div class="pregunta-numero">1</div>
+                                    <h5>Fortalezas</h5>
+                                    <p>¿Qué aspectos de mi práctica se fundamentan sólidamente en estos marcos teóricos? ¿Qué estoy haciendo bien desde esta perspectiva conceptual?</p>
+                                </div>
+                                
+                                <div class="pregunta-card">
+                                    <div class="pregunta-numero">2</div>
+                                    <h5>Tensiones</h5>
+                                    <p>¿Qué contradicciones o inconsistencias emergen cuando miro mi práctica desde estos marcos? ¿Qué aspectos entran en tensión?</p>
+                                </div>
+                                
+                                <div class="pregunta-card">
+                                    <div class="pregunta-numero">3</div>
+                                    <h5>Oportunidades</h5>
+                                    <p>¿Qué podría incorporar, modificar o profundizar en mi práctica a partir de estos marcos?</p>
+                                </div>
+                            </div>
+                            
+                            <h4>Proceso sugerido</h4>
+                            <ol class="proceso-lista">
+                                <li><strong>Elegir 2-3 marcos teóricos</strong> del módulo que te resuenen o consideres relevantes para tu práctica</li>
+                                <li><strong>Abrir tu ecosistema de IA</strong> (propio o general)</li>
+                                <li><strong>Formular tu prompt de análisis</strong> describiendo tu práctica y los marcos elegidos</li>
+                                <li><strong>Dialogar con la IA</strong> - hacer preguntas de seguimiento, profundizar</li>
+                                <li><strong>Identificar tu hallazgo más interesante</strong> para compartir en la galería</li>
+                            </ol>
+                            
+                            <div class="prompt-ejemplo">
+                                <h6>Ejemplo de prompt:</h6>
+                                <p><em>"Analiza esta práctica pedagógica [descripción breve] desde los marcos teóricos de diversidad estudiantil y procesos de aprendizaje. Identifica: 1) Fortalezas fundamentadas en estos marcos, 2) Tensiones o contradicciones, 3) Oportunidades de enriquecimiento."</em></p>
+                            </div>
+                            
+                            <div class="galeria-info">
+                                <h5>📸 Galería de Hallazgos</h5>
+                                <p>Después del trabajo individual, 5-6 personas compartirán brevemente en plenario:</p>
+                                <ul>
+                                    <li>¿Qué marco(s) teórico(s) usaste?</li>
+                                    <li>¿Cuál fue tu hallazgo más interesante?</li>
+                                    <li>¿Qué te sorprendió o desafió?</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="content-sidebar">
+                            <div class="info-box">
+                                <h5>Objetivo</h5>
+                                <p>Analizar la práctica pedagógica desde marcos teóricos sólidos, usando la IA como mediadora del análisis</p>
+                            </div>
+                            <div class="info-box reflexion">
+                                <h5>Aclaración importante</h5>
+                                <p>No se trata de pedirle a la IA que analice por ti, sino de usarla como interlocutor que te ayuda a ver aspectos que quizás no habías notado</p>
+                            </div>
+                            <div class="info-box proyeccion">
+                                <h5>Proyección</h5>
+                                <p>Este análisis es solo el comienzo. En el Momento 3 de la Práctica 6 profundizarás con más tiempo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MOMENTO 5 -->
+                <div class="tab-panel" id="momento5">
+                    <div class="moment-header-tab">
+                        <h3>Cierre y Proyección</h3>
+                        <span class="badge">8 minutos</span>
+                    </div>
+                    
+                    <div class="content-grid">
+                        <div class="content-main">
+                            <h4>Síntesis Colectiva: "Una Palabra"</h4>
+                            <p>Cada uno compartirá en el chat <strong>UNA PALABRA</strong> que sintetice lo que se lleva de este encuentro. Puede ser una palabra que capture:</p>
+                            <ul>
+                                <li>Un aprendizaje</li>
+                                <li>Una emoción</li>
+                                <li>Una pregunta</li>
+                                <li>Una intención</li>
+                            </ul>
+                            
+                            <div class="nube-palabras-placeholder">
+                                <p><em>Las palabras compartidas crearán una "nube verbal" que captura la riqueza de lo vivido</em></p>
+                            </div>
+                            
+                            <h4>Tres Ideas Clave para Llevarnos</h4>
+                            
+                            <div class="ideas-clave-grid">
+                                <div class="idea-card">
+                                    <div class="idea-numero">1</div>
+                                    <h5>La IA como provocadora del pensamiento</h5>
+                                    <p>La inteligencia artificial no piensa por nosotros, pero puede ayudarnos a pensar mejor. Puede hacernos preguntas que no nos habíamos hecho, mostrarnos perspectivas que no habíamos considerado.</p>
+                                </div>
+                                
+                                <div class="idea-card">
+                                    <div class="idea-numero">2</div>
+                                    <h5>La supervisión crítica es insustituible</h5>
+                                    <p>Nuestro conocimiento contextual, nuestro juicio pedagógico fundamentado, nuestra responsabilidad ética, son insustituibles. La IA es una herramienta poderosa, pero nunca reemplaza el pensamiento humano.</p>
+                                </div>
+                                
+                                <div class="idea-card">
+                                    <div class="idea-numero">3</div>
+                                    <h5>Los marcos teóricos iluminan la práctica</h5>
+                                    <p>Los cinco marcos del Módulo 2 no son abstracciones académicas. Son lentes que nos ayudan a ver aspectos de nuestras prácticas que de otro modo permanecerían invisibles.</p>
+                                </div>
+                            </div>
+                            
+                            <h4>Próximos Pasos</h4>
+                            
+                            <div class="proximos-pasos">
+                                <div class="paso-item">
+                                    <h6>✅ Completar Práctica 6</h6>
+                                    <p><strong>Momento 3:</strong> Analizar y enriquecer tu práctica desde los 5 marcos teóricos</p>
+                                    <p><strong>Momento 4:</strong> Sintetizar aprendizajes y proyectar compromisos pedagógicos</p>
+                                </div>
+                                
+                                <div class="paso-item">
+                                    <h6>📝 Texto Paralelo del Módulo 2</h6>
+                                    <p>Producción integradora final que incluye las 6 prácticas con reflexiones metacognitivas, debe ser multimedial y dialogar con un interlocutor elegido</p>
+                                    <p><strong>Fecha de entrega:</strong> [Completar según cronograma]</p>
+                                </div>
+                                
+                                <div class="paso-item">
+                                    <h6>🎓 Coloquio Final</h6>
+                                    <p>Cierre del posgrado donde integraremos todos los aprendizajes</p>
+                                    <p><strong>Fecha:</strong> [Completar según cronograma]</p>
+                                </div>
+                            </div>
+                            
+                            <blockquote class="quote-box final-quote">
+                                "La práctica reflexiva no consiste en acumular experiencias, sino en construir esquemas de acción y pensamiento que orienten futuras decisiones pedagógicas fundamentadas"
+                                <cite>— Philippe Perrenoud</cite>
+                            </blockquote>
+                            
+                            <div class="mensaje-final">
+                                <p><strong>Lo que experimentamos hoy</strong> - el taller lúdico, el análisis profundo, el intercambio colectivo - no son solo actividades para cumplir con una práctica. Son experiencias que, si las procesamos reflexivamente, nos transforman como docentes.</p>
+                                <p><strong>Gracias</strong> por su compromiso, por su apertura, por su disposición a experimentar, por su capacidad de sostener la mirada crítica incluso cuando jugábamos. Gracias por construir juntos este espacio de aprendizaje colectivo.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="content-sidebar">
+                            <div class="info-box">
+                                <h5>Objetivo</h5>
+                                <p>Sintetizar colectivamente los aprendizajes y proyectar los próximos pasos</p>
+                            </div>
+                            <div class="info-box reflexion">
+                                <h5>Tensión productiva</h5>
+                                <p>Sostener simultáneamente la curiosidad y el juicio crítico, la apertura y el discernimiento, la experimentación y la fundamentación</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- RECURSOS ADICIONALES -->
+    <section class="recursos-section">
+        <div class="container">
+            <h2>Recursos y Enlaces</h2>
+            
+            <div class="recursos-grid">
+                <div class="recurso-card">
+                    <h4>🔗 Documento Colaborativo</h4>
+                    <p>Espacio compartido para producciones, hallazgos y reflexiones</p>
+                    <p class="enlace-info">Enlace compartido en el chat de Meet</p>
+                </div>
+                
+                <div class="recurso-card">
+                    <h4>🤖 Ecosistemas de IA</h4>
+                    <p>Gemini Gems y NotebookLM con materiales del Módulo 2</p>
+                    <p class="enlace-info">Enlaces compartidos en el chat de Meet</p>
+                </div>
+                
+                <div class="recurso-card">
+                    <h4>🛠️ Herramientas para el Taller</h4>
+                    <ul class="herramientas-lista">
+                        <li><a href="https://gemini.google.com" target="_blank">Gemini</a></li>
+                        <li><a href="https://chat.openai.com" target="_blank">ChatGPT</a></li>
+                        <li><a href="https://ideogram.ai" target="_blank">Ideogram</a></li>
+                        <li><a href="https://suno.com" target="_blank">Suno AI</a></li>
+                        <li><a href="https://notebooklm.google.com" target="_blank">NotebookLM</a></li>
+                    </ul>
+                </div>
+                
+                <div class="recurso-card">
+                    <h4>📚 Materiales del Módulo 2</h4>
+                    <p>Textos obligatorios y complementarios sobre los 5 marcos teóricos</p>
+                    <p class="enlace-info">Disponibles en Moodle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <img src="https://esdu.ffyl.uncu.edu.ar/pluginfile.php/1/theme_adaptable/logo/1710238677/Logo_Esdu_Extendido.png" alt="ESDU" class="footer-logo">
+                    <p>Especialización en Docencia Universitaria</p>
+                    <p>Módulo 2: El Aprendizaje en la Universidad</p>
+                </div>
+                <div class="footer-encuentro">
+                    <h4>Encuentro Sincrónico - Práctica 6</h4>
+                    <p>📅 Viernes 14 de noviembre de 2025</p>
+                    <p>🕐 18:00 horas</p>
+                    <p>⏱️ Duración: 90 minutos</p>
+                    <a href="https://bit.ly/esdu-meet" target="_blank" class="btn-meet-footer">Unirse a Meet</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ESDU - Facultad de Filosofía y Letras - UNCuyo</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
